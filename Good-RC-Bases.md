@@ -11,7 +11,7 @@ Measuring in at over **29.5" long and 21" wide**, this extra-large, extra-powerf
 
 ### CEN Racing 9514 GST-E Colossus RTR Monster Truck (1/8 Scale), Black -- $552.08
 
-[[Web Link]](http://ecx.images-amazon.com/images/I/81Z79zRzO7L._SL1500_.jpg)
+[[Web Link](http://ecx.images-amazon.com/images/I/81Z79zRzO7L._SL1500_.jpg)]
 
 ![](http://ecx.images-amazon.com/images/I/81Z79zRzO7L._SL1500_.jpg)
 
