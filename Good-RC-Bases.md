@@ -19,7 +19,7 @@ This is the CEN Colossus GST-E 1/8 Scale Brushless 4WD Monster Truck, with an in
 
 Taming all this power is done by the same reliable, high performance three differential drive-train. The suspension of the Shootout is optimized for electric power, and is closely related to the superb Firestorm platform. It features fully independent suspension front and rear with adjustable camber, roll center, toe, and many other tuning options. The high volume big bore oil filled shocks are also fully adjustable, allowing you to fine tune the buggies dampening characteristics. 
 
-Redcat Racing Volcano EPX Electric Truck, Blue/Silver, 1/10 Scale -- $139.99 -- [[Web Link](http://www.amazon.com/Redcat-Racing-Volcano-Electric-Silver/dp/B00CEP8YN4/ref=sr_1_11?s=toys-and-games&ie=UTF8&qid=1435468800&sr=1-11&keywords=4wd+rc+truck+1%3A8)]
+### Redcat Racing Volcano EPX Electric Truck, Blue/Silver, 1/10 Scale -- $139.99 -- [[Web Link](http://www.amazon.com/Redcat-Racing-Volcano-Electric-Silver/dp/B00CEP8YN4/ref=sr_1_11?s=toys-and-games&ie=UTF8&qid=1435468800&sr=1-11&keywords=4wd+rc+truck+1%3A8)]
 
 ![](http://ecx.images-amazon.com/images/I/61LzfLaCW9L._SL1000_.jpg)
 
