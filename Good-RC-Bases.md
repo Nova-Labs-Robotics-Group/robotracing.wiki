@@ -11,11 +11,10 @@ Measuring in at over **29.5" long and 21" wide**, this extra-large, extra-powerf
 
 ![](http://ecx.images-amazon.com/images/I/81Z79zRzO7L._SL1500_.jpg)
 
-This is the CEN Colossus GST-E 1/8 Scale Brushless 4WD Monster Truck, with an included 2.4GHz Radio System and 2200kV 4-Pole Brushless Motor and a Savox SA1230 SG monster torque servo. The Colossus GST-E is the largest, and most powerful 1/8 scale brushless monster truck in the market! 
+This is the CEN Colossus GST-E 1/8 Scale Brushless 4WD Monster Truck, with an included 2.4GHz Radio System and 2200kV 4-Pole Brushless Motor and a Savox SA1230 SG monster torque servo. The gargantuan 7.5 inch low profile tires with chrome wheels dwarf everything else out there and will provide plenty of grip for nearly any terrain you can find. Along with the wheels, the truck's body has been pre-painted in one of the best looking schemes to ever be included with a Ready-To-Rock truck. 
 
-The Colossus GST-E features three fully sealed differentials that can be filled with silicone oil (grease included out of factory) to tune the handling of the truck. The chassis design is perfectly balanced giving the truck superior handling regardless of the surface. An active center differential is included in the Colossus GST-E for better durability and on-track performance while an optional differential lock is available separately. 
+### Iron Track Shootout E8XBL 1:8 Scale RTR 4WD Brushless Buggy (Green) -- $329.00 + [[Web Link](http://www.amazon.com/Iron-Track-Shootout-E8XBL-SEPARATELY/dp/926980867X/ref=sr_1_5?s=toys-and-games&ie=UTF8&qid=1435468609&sr=1-5&keywords=4wd+rc+truck+1%3A8&refinements=p_72%3A1248963011)]
 
-The gargantuan 7.5 inch low profile tires with chrome wheels dwarf everything else out there and will provide plenty of grip for nearly any terrain you can find. Along with the wheels, the truck's body has been pre-painted in one of the best looking schemes to ever be included with a Ready-To-Rock truck. 
+![](http://ecx.images-amazon.com/images/I/4134Sqn0ZsL.jpg)
 
-
-
+Taming all this power is done by the same reliable, high performance three differential drive-train. The suspension of the Shootout is optimized for electric power, and is closely related to the superb Firestorm platform. It features fully independent suspension front and rear with adjustable camber, roll center, toe, and many other tuning options. The high volume big bore oil filled shocks are also fully adjustable, allowing you to fine tune the buggies dampening characteristics. 
