@@ -1,8 +1,6 @@
 This page contains a link to bases that we may like:
 
-### Chimera EP PRO RTR (1/5 Scale) -- $699.99
-
-[[web link](http://www.rampageshop.com/chimera-ep.html)]
+### Chimera EP PRO RTR (1/5 Scale) -- $699.99 -- [[web link](http://www.rampageshop.com/chimera-ep.html)]
 
 ![](http://www.rampageshop.com/uploads/4/1/3/1/4131046/1654233_orig.jpg)
 
