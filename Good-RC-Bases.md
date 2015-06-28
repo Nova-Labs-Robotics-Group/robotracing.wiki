@@ -7,9 +7,7 @@ This page contains a link to bases that we may like:
 
 Measuring in at over **29.5" long and 21" wide**, this extra-large, extra-powerful sand rail features 4WD, a powerful 1220kv brushless motor, dual 11.1v 25c 3600mah Lipo batteries, 150a ESC, 20kg steering servo, extra-thick countersunk chassis, sealed front and rear differentials and is fully ready to run - just add 8 AA batteries in the included 2.4GHz radio, charge the included Lipo battery packs with the included charger and GO!
 
-### CEN Racing 9514 GST-E Colossus RTR Monster Truck (1/8 Scale), Black -- $552.08
-
-[[Web Link](http://ecx.images-amazon.com/images/I/81Z79zRzO7L._SL1500_.jpg)]
+### CEN Racing 9514 GST-E Colossus RTR Monster Truck (1/8 Scale), Black -- $552.08 -- [[Web Link](http://ecx.images-amazon.com/images/I/81Z79zRzO7L._SL1500_.jpg)]
 
 ![](http://ecx.images-amazon.com/images/I/81Z79zRzO7L._SL1500_.jpg)
 
