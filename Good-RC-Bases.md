@@ -13,7 +13,7 @@ Measuring in at over **29.5" long and 21" wide**, this extra-large, extra-powerf
 
 This is the CEN Colossus GST-E 1/8 Scale Brushless 4WD Monster Truck, with an included 2.4GHz Radio System and 2200kV 4-Pole Brushless Motor and a Savox SA1230 SG monster torque servo. The gargantuan 7.5 inch low profile tires with chrome wheels dwarf everything else out there and will provide plenty of grip for nearly any terrain you can find. Along with the wheels, the truck's body has been pre-painted in one of the best looking schemes to ever be included with a Ready-To-Rock truck. 
 
-### Iron Track Shootout E8XBL 1:8 Scale RTR 4WD Brushless Buggy (Green) -- $329.00 + [[Web Link](http://www.amazon.com/Iron-Track-Shootout-E8XBL-SEPARATELY/dp/926980867X/ref=sr_1_5?s=toys-and-games&ie=UTF8&qid=1435468609&sr=1-5&keywords=4wd+rc+truck+1%3A8&refinements=p_72%3A1248963011)]
+### Iron Track Shootout E8XBL 1:8 Scale RTR 4WD Brushless Buggy (Green) -- $329.00 -- [[Web Link](http://www.amazon.com/Iron-Track-Shootout-E8XBL-SEPARATELY/dp/926980867X/ref=sr_1_5?s=toys-and-games&ie=UTF8&qid=1435468609&sr=1-5&keywords=4wd+rc+truck+1%3A8&refinements=p_72%3A1248963011)]
 
 ![](http://ecx.images-amazon.com/images/I/4134Sqn0ZsL.jpg)
 
