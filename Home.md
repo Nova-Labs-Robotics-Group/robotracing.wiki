@@ -7,3 +7,6 @@ This will be the top level page -- feel free to add/edit
 [Interesting HowTos](Interesting HowTos)
 
 [Possible Computation Engines](Possible Computation Engines)
+
+[Frequently Asked Questions](Frequently Asked Questions)
+
