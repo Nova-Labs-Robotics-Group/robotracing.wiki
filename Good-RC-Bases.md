@@ -24,3 +24,9 @@ Taming all this power is done by the same reliable, high performance three diffe
 ![](http://ecx.images-amazon.com/images/I/61LzfLaCW9L._SL1000_.jpg)
 
 The Volcano EXP is an electrifying four-wheel drive monster truck that is ready to run right out of the box! Get started in this exciting hobby with this bold RC vehicle, complete with an electric brushed 27T 540 motor, forward/reverse transmission, four wheel drive, high torque servo and a two channel AM radio. Equipped with an aggressively styled polycarbonate body scheme, huge soft compound RC off road tread, aluminum capped oil filled shocks, battery and charger, this vehicle is a mini eruption of enjoyment for any level RC enthusiast. Add 8 AA batteries to the remote and you are ready to conquer the toughest terrain!
+
+### Redcat Racing Everest-10 Electric Rock Crawler with Waterproof Electronics, 2.4Ghz Radio Control (1/10 Scale), Red
+
+Get ready for the rock crunching, boulder stomping, stone slamming Everest-10, 1/10th scale rock crawler! Challenge the laws of gravity with the ready-to-run Everest-10 rock crawler. Complete with front & rear multi-link suspension, front and rear transmission, 2.4Ghz Radio Control, Battery & Charger. Aggressive bead-lock rock crawling tires, four aluminum capped oil filled shocks, complete ball bearings throughout, and a two channel 2.4GHz Radio all make this 4X4 super crawler more than ready to navigate the most extreme terrain!.
+
+
