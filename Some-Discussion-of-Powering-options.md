@@ -86,7 +86,8 @@ shutdown()
 
 Loading a Python file during boot process
 Once you have entered either the interrupt based or while loop based code above into the Python IDE, you then need to create a folder called PiSupply in the /home/pi directory. Save the above code (whichever you choose) in the newly created folder at /home/pi/PiSupply – naming the file softshut.py or similar.
-Then open an LXTerminal session, and use the Nano text editor to add some code to enable the Python script we just created to run when the Pi boots up. Type in:
+Then open an LXTerminal session, and use the Nano text editor to add some code to enable the Python script we just created to run when the Pi boots up. Type in:  
+
 1	sudo nano /etc/rc.local
 and then add in the following code:
 1	python /home/pi/PiSupply/softshut.py &
