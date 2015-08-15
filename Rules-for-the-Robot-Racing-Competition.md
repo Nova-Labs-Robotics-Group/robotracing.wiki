@@ -62,6 +62,8 @@ RACEWAY COMPETITION RULES
 12. The distance traveled will be measured from the starting line to the point of the robot farthest forward when the race is terminated.
 13. A robot that knocks over or displaces a cone will receive a penalty. For each penalty during an attempt, three seconds will be added to the time when computing the score for the attempt. 
 14. Distance traveled and time taken will be equally weighted in determining the score for this competition.
+
+
 BONUS ROUND RULES
 
 1. If a robot successfully completes the entire course on at least one of its three attempts, it will qualify for a bonus round.
